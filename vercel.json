@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [{ "source": "/admin", "destination": "/", "permanent": false }],
+  "rewrites": [{ "source": "/c/:token", "destination": "/index.html" }]
+}
