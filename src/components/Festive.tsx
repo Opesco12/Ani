@@ -141,7 +141,7 @@ export function FestiveShell({ children }: { children: ReactNode }) {
       <Hills />
       <header className="festive-brand">
         <span className="greeting">✦ Season's Greetings ✦</span>
-        <span className="brand-mark">Ani's Ventures</span>
+        <span className="brand-mark">Ani's Venture</span>
       </header>
       <main className="festive-main">{children}</main>
     </div>

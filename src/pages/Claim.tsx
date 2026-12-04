@@ -92,7 +92,7 @@ export default function Claim() {
           <div className="big-emoji">🔍</div>
           <h2>We couldn't open this gift</h2>
           <p className="muted">{loadError}</p>
-          <p className="muted">Please check the link you were sent, or contact Ani's Ventures.</p>
+          <p className="muted">Please check the link you were sent, or contact Ani's Venture.</p>
         </div>
       </FestiveShell>
     )
@@ -115,7 +115,7 @@ export default function Claim() {
         <div className="note-card">
           <div className="big-emoji">📭</div>
           <h2>This gift link is no longer active</h2>
-          <p className="muted">Please contact Ani's Ventures if you think this is a mistake.</p>
+          <p className="muted">Please contact Ani's Venture if you think this is a mistake.</p>
         </div>
       </FestiveShell>
     )
@@ -306,8 +306,8 @@ function Presents({ link, fresh }: { link: PublicLink; fresh: boolean }) {
         <div className="tag-card collect">
           <div className="tag-hole" aria-hidden="true" />
           <p className="tag-title">How to collect</p>
-          <p>Keep this link or take a screenshot, then show it to Ani's Ventures to collect your gifts.</p>
-          <p className="signoff">With love, Ani's Ventures ❤️</p>
+          <p>Keep this link or take a screenshot, then show it to Ani's Venture to collect your gifts.</p>
+          <p className="signoff">With love, Ani's Venture ❤️</p>
         </div>
       )}
     </div>

@@ -42,7 +42,7 @@ function Login({ onDone }: { onDone: () => void }) {
       <Lights />
       <form className="card login-card" onSubmit={submit}>
         <div className="login-emoji" aria-hidden="true">🎄</div>
-        <div className="brand-mark dark">Ani's Ventures</div>
+        <div className="brand-mark dark">Ani's Venture</div>
         <h1>Festive Gifts</h1>
         <label className="field">
           <span>Password</span>
@@ -125,7 +125,7 @@ function Dashboard({ onLoggedOut }: { onLoggedOut: () => void }) {
       <header className="admin-header">
         <Lights />
         <div>
-          <div className="brand-mark">Ani's Ventures</div>
+          <div className="brand-mark">Ani's Venture</div>
           <div className="admin-sub">Festive Gifts 🎄</div>
         </div>
         <button className="btn btn-ghost-light" onClick={logout}>

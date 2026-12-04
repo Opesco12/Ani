@@ -1,4 +1,4 @@
--- The original Ani's Ventures gift list. 1–100 small, 101–200 big.
+-- The original Ani's Venture gift list. 1–100 small, 101–200 big.
 INSERT INTO gifts (id, tier, name, emoji) VALUES
 (1, 'small', 'Biro', '🖊️'),
 (2, 'small', 'Comb', '🪮'),

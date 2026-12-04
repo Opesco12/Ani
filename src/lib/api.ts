@@ -78,7 +78,7 @@ export function giftCountText(small: number, big: number) {
 export function whatsappShareUrl(token: string, small: number, big: number) {
   const n = small + big
   const message =
-    `🎁 Thank you for shopping with Ani's Ventures!\n\n` +
+    `🎁 Thank you for shopping with Ani's Venture!\n\n` +
     `You have ${n} gift${n === 1 ? '' : 's'} waiting for you. Tap the link, spin the wheel and see what you won:\n` +
     linkUrl(token)
   return `https://wa.me/?text=${encodeURIComponent(message)}`

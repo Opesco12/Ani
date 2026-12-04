@@ -1,6 +1,6 @@
-# Ani's Ventures · Gift links
+# Ani's Venture · Gift links
 
-Customers who buy from Ani's Ventures get a link, spin a wheel, and reveal their gifts.
+Customers who buy from Ani's Venture get a link, spin a wheel, and reveal their gifts.
 
 - **`/`**: the owner logs in, chooses how many big and small items a customer bought, and gets a link to copy or share on WhatsApp. Gifts are picked at random and reserved straight away, so no gift can go to two people. The owner also sees who claimed what, and can add or remove gifts.
 - **`/c/<code>`**: the customer enters their name (phone optional), spins once, and sees all their gifts. Opening the link again shows what they won.
